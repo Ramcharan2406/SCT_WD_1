@@ -36,7 +36,7 @@ This includes **fixed navigation bar** and dynamic background color change based
 
 ## Project Structure
 ```
-project-folder/
+project-folder
 |-- index.html
 |-- style.css
 |-- script.js
